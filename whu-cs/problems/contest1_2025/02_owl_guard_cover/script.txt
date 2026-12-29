@@ -1,0 +1,14 @@
+generator -n=1 -m=1 -mode=all_wall 1 > $
+generator -n=3 -m=5 -wall=20 2 > $
+generator -n=4 -m=4 -mode=all_empty 3 > $
+generator -n=4 -m=4 -mode=checker 4 > $
+generator -n=6 -m=6 -mode=all_empty 5 > $
+generator -n=6 -m=6 -wall=25 6 > $
+generator -n=6 -m=5 -wall=10 7 > $
+generator -n=5 -m=6 -wall=45 8 > $
+generator -n=10 -m=10 -mode=all_empty 9 > $
+generator -n=10 -m=10 -mode=all_wall 10 > $
+generator -n=10 -m=10 -mode=checker 11 > $
+generator -n=10 -m=10 -wall=15 12 > $
+generator -n=10 -m=10 -wall=35 13 > $
+generator -n=1 -m=10 -mode=all_empty 14 > $

@@ -1,0 +1,9 @@
+猫头鹰截获了一串纯数字密文 $S$。按照森林密码本的规则，数字 $0 \sim 25$ 分别对应小写字母 \texttt{a} $\sim$ \texttt{z}（即 $0 \to \texttt{a}, 1 \to \texttt{b}, \dots, 25 \to \texttt{z}$）。
+
+将密文 $S$ 切分为若干连续段进行翻译时，每一段可以是：
+\begin{itemize}
+\item 任意单个数字（$0 \sim 9$）；
+\item 数值在 $10 \sim 25$ 之间的两位数（不含前导零，即 \texttt{05} 不能作为两位数切分）。
+\end{itemize}
+
+请计算共有多少种不同的合法翻译方案，结果对 $10^9 + 7$ 取模。

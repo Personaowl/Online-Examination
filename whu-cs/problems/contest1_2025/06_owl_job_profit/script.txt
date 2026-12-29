@@ -1,0 +1,14 @@
+generator -n=1 -maxt=10 -maxz=100 1 > $
+generator -n=15 -maxt=20 -maxz=100 -mode=dense 2 > $
+generator -n=20 -maxt=50 -maxz=1000000000 -mode=chain 3 > $
+generator -n=20 -maxt=100 -maxz=1000 -mode=random 4 > $
+generator -n=2000 -maxt=10000 -maxz=1000000000 -mode=dense 5 > $
+generator -n=2000 -maxt=100000 -maxz=1000000000 -mode=chain 6 > $
+generator -n=2000 -maxt=1000000000 -maxz=1000000000 -mode=random 7 > $
+generator -n=2000 -maxt=1000000 -maxz=1000000000 -mode=same_end 8 > $
+generator -n=100000 -maxt=1000000000 -maxz=1000000000 -mode=random 9 > $
+generator -n=100000 -maxt=1000000000 -maxz=1000000000 -mode=chain 10 > $
+generator -n=100000 -maxt=1000000000 -maxz=1000000000 -mode=dense 11 > $
+generator -n=100000 -maxt=1000000000 -maxz=1000000000 -mode=same_end 12 > $
+generator -n=100000 -maxt=500000 -maxz=1000000000 -mode=dense 13 > $
+generator -n=100000 -maxt=1000000000 -maxz=1000000000 -mode=chain 14 > $

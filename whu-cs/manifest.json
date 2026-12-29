@@ -1,0 +1,260 @@
+{
+  "contests": {
+    "contest1_2025": {
+      "name": "WHU CS 2025 Postgraduate Exam",
+      "polygon_contest_id": 68085,
+      "prefix": "whu-2025-ky-"
+    },
+    "contest2_2024": {
+      "name": "WHU CS 2023-2024 Kaoyan & Baoyan",
+      "polygon_contest_id": null,
+      "prefix": "whu-2023- / whu-2024-"
+    },
+    "contest3_2022_2023": {
+      "name": "WHU CS 2022-2023 Baoyan & Kaoyan",
+      "polygon_contest_id": null,
+      "prefix": "whu-2022-2023-"
+    },
+    "contest4_2015_2019": {
+      "name": "WHU CS 2015-2019 Classic Archive",
+      "polygon_contest_id": null,
+      "prefix": "whu-classic-"
+    }
+  },
+  "problems": {
+    "whu-2025-ky-t1-array-query": {
+      "polygon_id": 668439,
+      "contest": "contest1_2025",
+      "path": "problems/contest1_2025/01_owl_array_query",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2025",
+        "data structures"
+      ],
+      "last_synced_utc": "2026-12-29T03:54:04Z"
+    },
+    "whu-2025-ky-t2-guard-cover": {
+      "polygon_id": 668441,
+      "contest": "contest1_2025",
+      "path": "problems/contest1_2025/02_owl_guard_cover",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2025",
+        "dp",
+        "bitmasks",
+        "dfs and similar"
+      ],
+      "last_synced_utc": "2026-12-29T03:55:47Z"
+    },
+    "whu-2025-ky-t3-timed-path": {
+      "polygon_id": 668442,
+      "contest": "contest1_2025",
+      "path": "problems/contest1_2025/03_owl_timed_path",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2025",
+        "graphs",
+        "shortest paths"
+      ],
+      "last_synced_utc": "2026-12-29T03:57:00Z"
+    },
+    "whu-2025-ky-t4-star-voyage": {
+      "polygon_id": 668443,
+      "contest": "contest1_2025",
+      "path": "problems/contest1_2025/04_owl_star_voyage",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2025",
+        "graphs",
+        "shortest paths"
+      ],
+      "last_synced_utc": "2026-12-29T03:58:32Z"
+    },
+    "whu-2025-ky-t5-circuit-check": {
+      "polygon_id": 668445,
+      "contest": "contest1_2025",
+      "path": "problems/contest1_2025/05_owl_circuit_check",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2025",
+        "dsu",
+        "graphs"
+      ],
+      "last_synced_utc": "2026-12-29T03:59:57Z"
+    },
+    "whu-2025-ky-t6-job-profit": {
+      "polygon_id": 668446,
+      "contest": "contest1_2025",
+      "path": "problems/contest1_2025/06_owl_job_profit",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2025",
+        "dp",
+        "binary search",
+        "sortings"
+      ],
+      "last_synced_utc": "2026-12-29T04:01:09Z"
+    },
+    "whu-2024-ky-t1-stock-profit": {
+      "polygon_id": 668498,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/01_owl_stock_profit",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2024",
+        "greedy",
+        "dp"
+      ],
+      "last_synced_utc": "2026-12-29T05:15:42Z"
+    },
+    "whu-2024-ky-t2-three-sum": {
+      "polygon_id": 668499,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/02_owl_three_sum",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2024",
+        "two pointers",
+        "sortings"
+      ],
+      "last_synced_utc": "2026-12-29T05:16:54Z"
+    },
+    "whu-2024-ky-t3-decode-cipher": {
+      "polygon_id": 668501,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/03_owl_decode_cipher",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2024",
+        "dp",
+        "strings"
+      ],
+      "last_synced_utc": "2026-12-29T05:18:05Z"
+    },
+    "whu-2023-ky-t1-two-sum": {
+      "polygon_id": 668503,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/04_owl_two_sum",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2023",
+        "two pointers",
+        "data structures"
+      ],
+      "last_synced_utc": "2026-12-29T05:19:33Z"
+    },
+    "whu-2023-ky-t2-max-subarray": {
+      "polygon_id": 668504,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/05_owl_max_subarray",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2023",
+        "dp",
+        "greedy"
+      ],
+      "last_synced_utc": "2026-12-29T05:20:45Z"
+    },
+    "whu-2023-ky-t3-robot-path": {
+      "polygon_id": 668506,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/06_owl_robot_path",
+      "tags": [
+        "whu-cs",
+        "kaoyan",
+        "year-2023",
+        "implementation",
+        "geometry"
+      ],
+      "last_synced_utc": "2026-12-29T05:21:41Z"
+    },
+    "whu-2023-by-t1-closest-primes": {
+      "polygon_id": 668508,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/07_owl_closest_primes",
+      "tags": [
+        "whu-cs",
+        "baoyan",
+        "year-2023",
+        "number theory"
+      ],
+      "last_synced_utc": "2026-12-29T05:22:50Z"
+    },
+    "whu-2023-by-t2-largest-rectangle": {
+      "polygon_id": 668509,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/08_owl_largest_rectangle",
+      "tags": [
+        "whu-cs",
+        "baoyan",
+        "year-2023",
+        "data structures"
+      ],
+      "last_synced_utc": "2026-12-29T05:23:54Z"
+    },
+    "whu-2023-by-t3-night-bridge": {
+      "polygon_id": 668511,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/09_owl_night_bridge",
+      "tags": [
+        "whu-cs",
+        "baoyan",
+        "year-2023",
+        "greedy",
+        "dp",
+        "sortings"
+      ],
+      "last_synced_utc": "2026-12-29T05:25:00Z"
+    },
+    "whu-2024-by-t1-two-medians": {
+      "polygon_id": 668512,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/10_owl_two_medians",
+      "tags": [
+        "whu-cs",
+        "baoyan",
+        "year-2024",
+        "binary search",
+        "two pointers"
+      ],
+      "last_synced_utc": "2026-12-29T05:26:15Z"
+    },
+    "whu-2024-by-t2-int-partition": {
+      "polygon_id": 668514,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/11_owl_int_partition",
+      "tags": [
+        "whu-cs",
+        "baoyan",
+        "year-2024",
+        "dp",
+        "math"
+      ],
+      "last_synced_utc": "2026-12-29T05:27:24Z"
+    },
+    "whu-2024-by-t3-multi-source-sp": {
+      "polygon_id": 668515,
+      "contest": "contest2_2024",
+      "path": "problems/contest2_2024/12_owl_multi_source_sp",
+      "tags": [
+        "whu-cs",
+        "baoyan",
+        "year-2024",
+        "graphs",
+        "shortest paths"
+      ],
+      "last_synced_utc": "2026-12-29T05:28:32Z"
+    }
+  }
+}

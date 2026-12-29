@@ -1,0 +1,10 @@
+generator -n=1 -mode=ext 1 > $
+generator -n=20 -mode=dec 2 > $
+generator -n=2000 -mode=random 3 > $
+generator -n=2000 -mode=ext 4 > $
+generator -n=200000 -mode=random 5 > $
+generator -n=200000 -mode=dec 6 > $
+generator -n=200000 -mode=inc 7 > $
+generator -n=200000 -mode=ext 8 > $
+generator -n=200000 -maxp=1000 -mode=random 9 > $
+generator -n=200000 -mode=random 10 > $

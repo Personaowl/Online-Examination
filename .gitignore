@@ -1,0 +1,24 @@
+# Secrets & local credentials
+.env
+**/.env
+*.secret
+*.key
+
+# Cloned third-party reference repos
+**/reference/
+
+# Python / C++ build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.exe
+*.out
+*.obj
+*.o
+build/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

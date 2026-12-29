@@ -1,0 +1,10 @@
+generator -n=1 -mode=all_neg 1 > $
+generator -n=30 -mode=ties 2 > $
+generator -n=2000 -mode=random 3 > $
+generator -n=2000 -mode=all_zero 4 > $
+generator -n=200000 -mode=random 5 > $
+generator -n=200000 -mode=all_neg 6 > $
+generator -n=200000 -mode=ext 7 > $
+generator -n=200000 -mode=ties 8 > $
+generator -n=200000 -lim=100 -mode=random 9 > $
+generator -n=200000 -mode=random 10 > $

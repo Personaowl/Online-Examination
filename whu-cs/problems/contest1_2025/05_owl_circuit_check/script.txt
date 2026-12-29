@@ -1,0 +1,14 @@
+generator -T=5 -k=20 -maxv=50 -mode=self_conflict 1 > $
+generator -T=10 -k=200 -maxv=500 -mode=mixed 2 > $
+generator -T=10 -k=500 -maxv=500 -mode=mixed 3 > $
+generator -T=10 -k=500 -maxv=500 -mode=all_no 4 > $
+generator -T=4 -k=50000 -maxv=100000 -mode=mixed 5 > $
+generator -T=2 -k=100000 -maxv=100000 -mode=mixed 6 > $
+generator -T=2 -k=100000 -maxv=100000 -mode=all_no 7 > $
+generator -T=10 -k=20000 -maxv=100000 -mode=self_conflict 8 > $
+generator -T=2 -k=100000 -maxv=1000000000 -mode=mixed 9 > $
+generator -T=2 -k=100000 -maxv=1000000000 -mode=all_no 10 > $
+generator -T=10 -k=20000 -maxv=1000000000 -mode=mixed 11 > $
+generator -T=5 -k=40000 -maxv=1000000000 -mode=self_conflict 12 > $
+generator -T=2 -k=100000 -maxv=1000000000 -mode=mixed 13 > $
+generator -T=4 -k=50000 -maxv=1000000000 -mode=mixed 14 > $

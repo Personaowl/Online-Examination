@@ -1,0 +1,14 @@
+generator -n=1 -m=20 -qprob=50 1 > $
+generator -n=100 -m=200 -qprob=50 -mode=all_neg 2 > $
+generator -n=1000 -m=1000 -qprob=50 3 > $
+generator -n=1000 -m=1000 -mode=anti_brute 4 > $
+generator -n=50000 -m=50000 -qprob=100 5 > $
+generator -n=100000 -m=100000 -qprob=100 -mode=wide 6 > $
+generator -n=100000 -m=100000 -qprob=100 -mode=all_neg 7 > $
+generator -n=100000 -m=100000 -qprob=100 8 > $
+generator -n=100000 -m=100000 -qprob=50 9 > $
+generator -n=100000 -m=100000 -qprob=70 -mode=wide 10 > $
+generator -n=100000 -m=100000 -mode=anti_brute 11 > $
+generator -n=100000 -m=100000 -mode=all_neg -qprob=60 12 > $
+generator -n=100000 -m=100000 -qprob=20 13 > $
+generator -n=100000 -m=100000 -mode=anti_brute 14 > $

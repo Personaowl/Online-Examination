@@ -1,0 +1,10 @@
+generator -n=1 -mode=yes 1 > $
+generator -n=20 -mode=same_val 2 > $
+generator -n=2000 -mode=yes 3 > $
+generator -n=2000 -mode=no 4 > $
+generator -n=200000 -mode=yes 5 > $
+generator -n=200000 -mode=no 6 > $
+generator -n=200000 -mode=same_val 7 > $
+generator -n=200000 -mode=ext_max 8 > $
+generator -n=200000 -mode=ext_min 9 > $
+generator -n=200000 -mode=no 10 > $

@@ -1,0 +1,14 @@
+generator -l=1 -r=1 1 > $
+generator -l=1 -r=10 2 > $
+generator -l=24 -r=28 3 > $
+generator -l=500 -r=1000 4 > $
+generator -l=1 -r=100000 5 > $
+generator -l=50000 -r=100000 6 > $
+generator -l=99900 -r=99999 7 > $
+generator -l=31397 -r=31468 8 > $
+generator -l=1 -r=10000000 9 > $
+generator -l=5000000 -r=10000000 10 > $
+generator -l=9000000 -r=10000000 11 > $
+generator -l=9999900 -r=10000000 12 > $
+generator -l=9999992 -r=10000000 13 > $
+generator -l=10000000 -r=10000000 14 > $

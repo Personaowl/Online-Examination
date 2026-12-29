@@ -1,0 +1,14 @@
+generator -n=1 -mode=all_zero 1 > $
+generator -n=50 -maxh=100 -mode=random 2 > $
+generator -n=500 -mode=valley 3 > $
+generator -n=500 -mode=inc 4 > $
+generator -n=3000 -mode=random 5 > $
+generator -n=3000 -mode=dec 6 > $
+generator -n=3000 -mode=all_max 7 > $
+generator -n=3000 -mode=valley 8 > $
+generator -n=200000 -mode=random 9 > $
+generator -n=200000 -mode=inc 10 > $
+generator -n=200000 -mode=dec 11 > $
+generator -n=200000 -mode=all_max 12 > $
+generator -n=200000 -mode=valley 13 > $
+generator -n=200000 -maxh=500 -mode=random 14 > $

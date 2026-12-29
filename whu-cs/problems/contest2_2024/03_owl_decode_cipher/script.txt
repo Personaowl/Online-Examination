@@ -1,0 +1,14 @@
+generator -n=1 -mode=all_zero 1 > $
+generator -n=15 -mode=twos_and_sixes 2 > $
+generator -n=20 -mode=all_one 3 > $
+generator -n=20 -mode=max_branch 4 > $
+generator -n=35 -mode=random 5 > $
+generator -n=40 -mode=all_one 6 > $
+generator -n=40 -mode=twos_and_sixes 7 > $
+generator -n=40 -mode=all_zero 8 > $
+generator -n=100000 -mode=all_one 9 > $
+generator -n=100000 -mode=max_branch 10 > $
+generator -n=100000 -mode=twos_and_sixes 11 > $
+generator -n=100000 -mode=random 12 > $
+generator -n=100000 -mode=all_zero 13 > $
+generator -n=100000 -mode=random 14 > $

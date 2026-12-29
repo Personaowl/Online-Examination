@@ -1,0 +1,4 @@
+generator -lo=-100 -hi=100 1 > $
+generator -lo=-1000000000 -hi=1000000000 2 > $
+generator -lo=1000000000 -hi=1000000000 3 > $
+generator -lo=-1000000000 -hi=-1000000000 4 > $

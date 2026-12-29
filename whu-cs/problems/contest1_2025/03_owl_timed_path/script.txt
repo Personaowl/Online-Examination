@@ -1,0 +1,14 @@
+generator -n=1 -m=0 1 > $
+generator -n=10 -m=25 -maxw=100 -maxx=500 -mode=layered 2 > $
+generator -n=15 -m=30 -maxw=1000000000 -maxx=1000000000 -mode=layered 3 > $
+generator -n=15 -m=30 -maxw=100 -maxx=500 -mode=unreachable 4 > $
+generator -n=500 -m=3000 -maxw=10000 -maxx=500000 -mode=layered 5 > $
+generator -n=1000 -m=5000 -maxw=1000000000 -maxx=1000000000 -mode=layered 6 > $
+generator -n=1000 -m=5000 -maxw=1000 -maxx=1000000 -mode=chain 7 > $
+generator -n=1000 -m=5000 -mode=unreachable 8 > $
+generator -n=100000 -m=200000 -mode=layered 9 > $
+generator -n=100000 -m=200000 -mode=chain 10 > $
+generator -n=100000 -m=200000 -maxw=1000000000 -maxx=1000000000 -mode=layered 11 > $
+generator -n=100000 -m=200000 -mode=random 12 > $
+generator -n=100000 -m=200000 -mode=unreachable 13 > $
+generator -n=100000 -m=200000 -maxw=0 -maxx=0 -mode=layered 14 > $

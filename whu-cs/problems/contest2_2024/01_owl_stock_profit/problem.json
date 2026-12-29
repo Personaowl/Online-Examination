@@ -1,0 +1,29 @@
+{
+  "polygon_name": "whu-2024-ky-t1-stock-profit",
+  "polygon_id": null,
+  "contest": "contest2_2024",
+  "time_limit_ms": 1000,
+  "memory_limit_mb": 256,
+  "input_file": "stdin",
+  "output_file": "stdout",
+  "interactive": false,
+  "checker": "std::ncmp.cpp",
+  "validator": "validator.cpp",
+  "generators": ["generator.cpp"],
+  "solutions": [
+    {"file": "std.cpp", "tag": "MA"},
+    {"file": "brute.cpp", "tag": "TL", "stress_reference": true}
+  ],
+  "stress_max_script_index": 4,
+  "enable_points": true,
+  "manual_tests": [
+    {"index": 1, "input": "sample_01.in", "answer": "sample_01.ans", "sample": true, "group": "0", "points": 0}
+  ],
+  "script": "script.txt",
+  "test_groups": [
+    {"name": "0", "tests": [1], "points_policy": "COMPLETE_GROUP", "feedback_policy": "COMPLETE", "points": 0},
+    {"name": "1", "tests": [2, 3, 4, 5], "points_policy": "COMPLETE_GROUP", "feedback_policy": "COMPLETE", "points": 40},
+    {"name": "2", "tests": [6, 7, 8, 9, 10, 11], "points_policy": "COMPLETE_GROUP", "feedback_policy": "COMPLETE", "dependencies": ["1"], "points": 60}
+  ],
+  "tags": ["whu-cs", "kaoyan", "year-2024", "greedy", "dp"]
+}

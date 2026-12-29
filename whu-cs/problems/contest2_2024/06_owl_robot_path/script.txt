@@ -1,0 +1,10 @@
+generator -n=1 -mode=forward 1 > $
+generator -n=50 -mode=left_spin 2 > $
+generator -n=1000 -mode=random 3 > $
+generator -n=1000 -mode=south 4 > $
+generator -n=200000 -mode=random 5 > $
+generator -n=200000 -mode=forward 6 > $
+generator -n=200000 -mode=south 7 > $
+generator -n=200000 -mode=right_spin 8 > $
+generator -n=200000 -mode=random 9 > $
+generator -n=200000 -mode=random 10 > $

@@ -1,0 +1,11 @@
+.env
+reference/
+__pycache__/
+*.pyc
+*.exe
+*.out
+*.obj
+*.o
+build/
+.DS_Store
+Thumbs.db

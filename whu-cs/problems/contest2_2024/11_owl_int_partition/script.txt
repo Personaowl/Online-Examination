@@ -1,0 +1,14 @@
+generator -n=1 1 > $
+generator -n=10 2 > $
+generator -n=20 3 > $
+generator -n=25 4 > $
+generator -n=100 5 > $
+generator -n=250 6 > $
+generator -n=400 7 > $
+generator -n=500 8 > $
+generator -n=1000 9 > $
+generator -n=2000 10 > $
+generator -n=3000 11 > $
+generator -n=4000 12 > $
+generator -n=4999 13 > $
+generator -n=5000 14 > $

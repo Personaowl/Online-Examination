@@ -1,0 +1,10 @@
+generator -n=3 -mode=ext 1 > $
+generator -n=50 -lim=20 -mode=random 2 > $
+generator -n=200 -lim=500 -mode=random 3 > $
+generator -n=200 -mode=all_zero 4 > $
+generator -n=3000 -lim=1000000 -mode=random 5 > $
+generator -n=3000 -lim=1000000000 -mode=ext 6 > $
+generator -n=3000 -mode=all_pos 7 > $
+generator -n=3000 -mode=all_zero 8 > $
+generator -n=3000 -lim=50000 -mode=random 9 > $
+generator -n=3000 -lim=1000000000 -mode=random 10 > $

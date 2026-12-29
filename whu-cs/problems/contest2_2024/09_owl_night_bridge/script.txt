@@ -1,0 +1,14 @@
+generator -n=1 -mode=all_one 1 > $
+generator -n=3 -maxt=100 -mode=random 2 > $
+generator -n=7 -maxt=500 -mode=two_fast 3 > $
+generator -n=8 -maxt=1000 -mode=one_fast 4 > $
+generator -n=1000 -mode=random 5 > $
+generator -n=1000 -mode=two_fast 6 > $
+generator -n=1000 -mode=one_fast 7 > $
+generator -n=1000 -mode=all_max 8 > $
+generator -n=100000 -mode=random 9 > $
+generator -n=100000 -mode=two_fast 10 > $
+generator -n=100000 -mode=one_fast 11 > $
+generator -n=100000 -mode=all_max 12 > $
+generator -n=100000 -mode=all_one 13 > $
+generator -n=99999 -mode=random 14 > $

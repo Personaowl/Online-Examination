@@ -1,0 +1,10 @@
+generator -n=1 -m=1 -mode=ext 1 > $
+generator -n=20 -m=21 -mode=disjoint 2 > $
+generator -n=2000 -m=1999 -mode=random 3 > $
+generator -n=2000 -m=2000 -mode=equal 4 > $
+generator -n=200000 -m=200000 -mode=random 5 > $
+generator -n=200000 -m=199999 -mode=random 6 > $
+generator -n=200000 -m=200000 -mode=disjoint 7 > $
+generator -n=1 -m=200000 -mode=ext 8 > $
+generator -n=200000 -m=1 -mode=ext 9 > $
+generator -n=200000 -m=200000 -mode=equal 10 > $

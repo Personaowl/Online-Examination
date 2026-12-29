@@ -1,0 +1,14 @@
+generator -n=1 -m=0 -ks=1 -kt=1 -mode=overlap 1 > $
+generator -n=50 -m=200 -ks=5 -kt=5 -maxw=100 -mode=random 2 > $
+generator -n=200 -m=1000 -ks=10 -kt=10 -mode=chain 3 > $
+generator -n=200 -m=1000 -ks=50 -kt=50 -mode=unreachable 4 > $
+generator -n=2000 -m=10000 -ks=20 -kt=20 -mode=random 5 > $
+generator -n=2000 -m=10000 -ks=20 -kt=50 -mode=chain 6 > $
+generator -n=2000 -m=10000 -ks=20 -kt=20 -mode=unreachable 7 > $
+generator -n=2000 -m=10000 -ks=10 -kt=10 -mode=overlap 8 > $
+generator -n=100000 -m=200000 -ks=10000 -kt=1000 -mode=unreachable 9 > $
+generator -n=100000 -m=200000 -ks=20000 -kt=500 -mode=chain 10 > $
+generator -n=100000 -m=200000 -ks=5000 -kt=5000 -mode=random 11 > $
+generator -n=100000 -m=200000 -ks=100000 -kt=100000 -mode=overlap 12 > $
+generator -n=100000 -m=200000 -ks=15000 -kt=100 -mode=unreachable 13 > $
+generator -n=100000 -m=200000 -ks=1 -kt=1 -maxw=1000000000 -mode=chain 14 > $

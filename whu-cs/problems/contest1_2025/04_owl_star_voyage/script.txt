@@ -1,0 +1,14 @@
+generator -n=1 -m=0 -mode=same_se 1 > $
+generator -n=50 -m=200 -maxg=1000 -maxw=1000 -mode=random 2 > $
+generator -n=200 -m=1000 -mode=alt_g 3 > $
+generator -n=200 -m=1000 -mode=unreachable 4 > $
+generator -n=1000 -m=10000 -mode=random 5 > $
+generator -n=1000 -m=10000 -mode=chain 6 > $
+generator -n=1000 -m=10000 -mode=alt_g 7 > $
+generator -n=1000 -m=10000 -mode=unreachable 8 > $
+generator -n=100000 -m=200000 -mode=random 9 > $
+generator -n=100000 -m=200000 -mode=chain 10 > $
+generator -n=100000 -m=200000 -mode=alt_g 11 > $
+generator -n=100000 -m=200000 -mode=unreachable 12 > $
+generator -n=100000 -m=200000 -mode=same_se 13 > $
+generator -n=100000 -m=199999 -maxg=1000000000 -maxw=1000000000 -mode=chain 14 > $

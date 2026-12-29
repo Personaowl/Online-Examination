@@ -1,0 +1,10 @@
+generator 1 1 100 random 1 > 2
+generator 1 30 1000 random 2 > 3
+generator 30 1 1000 random 3 > 4
+generator 30 30 1000000 checker 4 > 5
+generator 100 100 1000000 random 5 > 6
+generator 400 1 1000000 random 6 > 7
+generator 1 400 1000000 random 7 > 8
+generator 400 400 1000000 zero 8 > 9
+generator 400 400 1000000 max 9 > 10
+generator 400 400 1000000 random 10 > 11

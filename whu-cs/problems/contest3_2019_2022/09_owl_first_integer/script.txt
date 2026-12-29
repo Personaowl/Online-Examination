@@ -1,0 +1,10 @@
+generator 1 100 sub1_basic 1 > 2
+generator 1 100 sub1_zeros 2 > 3
+generator 1 100 sub1_none 3 > 4
+generator 1 100 sub1_max 4 > 5
+generator 1 200000 long_prefix 5 > 6
+generator 1 200000 long_zeros_big 6 > 7
+generator 1 200000 all_digits_max 7 > 8
+generator 1 200000 all_zeros 8 > 9
+generator 1000 200000 multi 9 > 10
+generator 50 150000 multi 10 > 11

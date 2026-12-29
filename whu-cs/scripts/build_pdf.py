@@ -44,24 +44,34 @@ def tex_to_html(tex: str) -> str:
 
     s = html.escape(s)
 
+    s = s.replace(r"\{", "@@LBRACE@@").replace(r"\}", "@@RBRACE@@")
     s = re.sub(r"\\texttt\{([^}]*)\}", r"<code>\1</code>", s)
     s = re.sub(r"\\t\{([^}]*)\}", r"<code>\1</code>", s)
     s = re.sub(r"\\textbf\{([^}]*)\}", r"<strong>\1</strong>", s)
     s = re.sub(r"\\emph\{([^}]*)\}", r"<em>\1</em>", s)
     s = s.replace(r"\#", "#").replace(r"\_", "_").replace(r"\%", "%")
+    s = s.replace("@@LBRACE@@", "{").replace("@@RBRACE@@", "}")
 
-    def replace_itemize(match: re.Match[str]) -> str:
-        body = match.group(1)
-        items = [it.strip() for it in re.split(r"\\item\b", body) if it.strip()]
-        li_html = "".join(f"<li>{it}</li>" for it in items)
-        return f"<ul>{li_html}</ul>"
+    def replace_list(tag: str):
+        def _repl(match: re.Match[str]) -> str:
+            body = match.group(1)
+            items = [it.strip() for it in re.split(r"\\item\b", body) if it.strip()]
+            li_html = "".join(f"<li>{it}</li>" for it in items)
+            return f"<{tag}>{li_html}</{tag}>"
+        return _repl
 
-    s = re.sub(r"\\begin\{itemize\}([\s\S]*?)\\end\{itemize\}", replace_itemize, s)
+    # Process innermost lists first so nested itemize inside enumerate renders cleanly
+    for _ in range(3):
+        prev = s
+        s = re.sub(r"\\begin\{itemize\}((?:(?!\\begin\{(?:itemize|enumerate)\})[\s\S])*?)\\end\{itemize\}", replace_list("ul"), s)
+        s = re.sub(r"\\begin\{enumerate\}((?:(?!\\begin\{(?:itemize|enumerate)\})[\s\S])*?)\\end\{enumerate\}", replace_list("ol"), s)
+        if s == prev:
+            break
 
     blocks = [b.strip() for b in re.split(r"\n\s*\n", s) if b.strip()]
     out_parts: list[str] = []
     for b in blocks:
-        if b.startswith("<ul>") and b.endswith("</ul>"):
+        if (b.startswith("<ul>") and b.endswith("</ul>")) or (b.startswith("<ol>") and b.endswith("</ol>")):
             out_parts.append(b)
         else:
             out_parts.append(f"<p>{b.replace(chr(10), '<br>')}</p>")
@@ -182,7 +192,7 @@ def build_contest_html(contest_dir: Path, contest_title: str, subtitle: str) -> 
       margin-bottom: 22px;
     }}
     .cover h1 {{
-      font-size: 16.5pt;
+      font-size: 15.5pt;
       color: #1e3a8a;
       margin: 0 0 8px;
     }}
@@ -232,7 +242,7 @@ def build_contest_html(contest_dir: Path, contest_title: str, subtitle: str) -> 
       padding-left: 8px;
     }}
     p {{ margin: 6px 0; }}
-    ul {{ margin: 6px 0 8px 20px; padding: 0; }}
+    ul, ol {{ margin: 6px 0 8px 20px; padding: 0; }}
     li {{ margin: 3px 0; }}
     code {{
       font-family: Consolas, "Courier New", monospace;

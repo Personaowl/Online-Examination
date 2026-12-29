@@ -1,0 +1,10 @@
+generator 10 80 10 40 normal 11 > 2
+generator 50 500 50 120 normal 22 > 3
+generator 10 60 15 80 no_overlap 33 > 4
+generator 5 40 20 50 all_subset 44 > 5
+generator 1 20000 10000 30000 normal 55 > 6
+generator 5000 200000 50000 60000 normal 66 > 7
+generator 200 200000 50000 100000 normal 77 > 8
+generator 1000 200000 50000 120000 no_overlap 88 > 9
+generator 50 150000 50000 50000 all_subset 99 > 10
+generator 500 200000 50000 55000 normal 111 > 11

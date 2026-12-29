@@ -1,0 +1,10 @@
+generator 1 255 single_valid > 2
+generator 1 255 single_bad_stop > 3
+generator 1 255 single_unaligned > 4
+generator 1 6 single_edge > 5
+generator 1 300000 long_valid > 6
+generator 1 300000 long_late_stop > 7
+generator 1 300000 single_unaligned > 8
+generator 10000 30 many_max_T > 9
+generator 500 600 mix 101 > 10
+generator 20 15000 mix 202 > 11

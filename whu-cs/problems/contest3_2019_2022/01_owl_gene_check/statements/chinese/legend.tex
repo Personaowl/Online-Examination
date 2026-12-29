@@ -1,0 +1,11 @@
+猫头鹰在生物实验室里收集了 $T$ 条由大写字母 \texttt{A}、\texttt{C}、\texttt{T}、\texttt{G} 组成的 DNA 序列。每连续 $3$ 个碱基组成一个密码子。
+
+一条序列 $S$ 被称为\textbf{潜在基因}，当且仅当同时满足以下条件：
+\begin{enumerate}
+\item 长度 $|S|$ 是 $3$ 的倍数，且 $|S| \ge 6$；
+\item 以 \texttt{ATG} 开头；
+\item 以 \texttt{TAG}、\texttt{TAA} 或 \texttt{TGA} 结尾；
+\item 除去开头和结尾，中间所有完整密码子（即从下标 $3, 6, \dots, |S|-6$ 开始的长度为 $3$ 的子串，0-indexed）均\textbf{不能}是终止密码子（\texttt{TAG}、\texttt{TAA} 或 \texttt{TGA}）。
+\end{enumerate}
+
+请你帮助猫头鹰依次判断每条序列是否为潜在基因。

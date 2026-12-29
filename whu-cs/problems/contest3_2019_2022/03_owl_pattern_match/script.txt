@@ -1,0 +1,10 @@
+generator 1 1 all_a 1 > 2
+generator 2000 1000 anti_naive 2 > 3
+generator 2000 15 periodic 3 > 4
+generator 50 100 p_longer 4 > 5
+generator 500000 250000 anti_naive 5 > 6
+generator 500000 100000 all_a 6 > 7
+generator 500000 500000 all_a 7 > 8
+generator 500000 777 periodic 8 > 9
+generator 500000 20 binary 9 > 10
+generator 500000 30 random 10 > 11

@@ -1,0 +1,10 @@
+generator 1 single 1 > 3
+generator 1000 valid 2 > 4
+generator 1000 random 3 > 5
+generator 1000 empty_all 4 > 6
+generator 200000 anti_n2 5 > 7
+generator 200000 anti_n2_valid_tail 6 > 8
+generator 200000 valid 7 > 9
+generator 200000 random 8 > 10
+generator 200000 empty_all 9 > 11
+generator 199999 random 10 > 12

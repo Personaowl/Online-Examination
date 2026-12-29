@@ -1,0 +1,10 @@
+generator 1 1 1 same_day 1 > 2
+generator 2000 2000 10000 same_day 2 > 3
+generator 2000 2000 10000 dense_days 3 > 4
+generator 2000 2000 10000 random 4 > 5
+generator 200000 1000000000 1000000000 same_day 5 > 6
+generator 200000 1000000000 1000000000 dense_days 6 > 7
+generator 200000 1000000000 1000000000 random 7 > 8
+generator 200000 1000000000 1000000000 all_diff_days 8 > 9
+generator 100000 50000 1000000000 dense_days 9 > 10
+generator 200000 1000 1000000000 random 10 > 11
